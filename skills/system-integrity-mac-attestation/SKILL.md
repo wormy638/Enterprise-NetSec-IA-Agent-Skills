@@ -1,9 +1,14 @@
 ---
 name: system-integrity-mac-attestation
 description: "Engineers Mandatory Access Control (SELinux, AppArmor), File Integrity Monitoring (AIDE, Wazuh, IMA/EVM), hardware root of trust (UEFI Secure Boot, TPM 2.0, Keylime), and Confidential Computing attestation (AMD SEV-SNP, Intel TDX, AWS Nitro Enclaves). Use when authoring or troubleshooting SELinux/AppArmor policies, triaging AVC denials, deploying FIM or IMA/EVM, configuring measured boot or Keylime remote attestation, or verifying TEE attestation."
-category: information-assurance
-risk: caution
-source: community
+category: security
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/system-integrity-mac-attestation
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [selinux, apparmor, mac, fim, ima-evm, tpm2, secure-boot, keylime, confidential-computing, attestation]
 date_added: "2026-12-13"
 plugin: aas-information-assurance-high-assurance-systems

@@ -1,9 +1,14 @@
 ---
 name: routing-protocols-bgp-ospf-isis
 description: "Design, configure, and troubleshoot production eBGP/iBGP, OSPFv2/v3, IS-IS, BFD, community-based route policies, and RIB-to-FIB forwarding across Cisco IOS-XE, IOS-XR, NX-OS, Juniper Junos, and Arista EOS. Use when engineering BGP/IGP routing, building intra-AS community traffic-control policies, tuning BFD convergence, or diagnosing RIB-vs-FIB discrepancies."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/routing-protocols-bgp-ospf-isis
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, bgp, ospf, is-is, bfd, routing-policy, rib-fib, cef, junos, ios-xr, ios-xe, arista-eos]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

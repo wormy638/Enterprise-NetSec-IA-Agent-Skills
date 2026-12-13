@@ -1,9 +1,14 @@
 ---
 name: sdwan-sase-architecture
 description: "Design, configure, migrate, and troubleshoot enterprise SD-WAN overlays, application-aware SLA routing, and SSE/SASE cloud security integrations. Use when architecting Cisco Catalyst SD-WAN, Fortinet Secure SD-WAN, Prisma SD-WAN, Aruba EdgeConnect, or VeloCloud topologies, tuning SLA path selection, connecting branches via GRE/IPsec to Zscaler, Netskope, or Prisma Access, or debugging BFD, tunnel health, and asymmetric routing."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/sdwan-sase-architecture
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, sd-wan, sase, sse, ztna, fortios, cisco-sdwan, ipsec, bgp, routing]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

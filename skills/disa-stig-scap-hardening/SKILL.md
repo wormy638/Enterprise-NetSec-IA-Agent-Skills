@@ -1,9 +1,14 @@
 ---
 name: disa-stig-scap-hardening
 description: "Assess, remediate, and document DISA STIG and SRG compliance using SCAP, OpenSCAP, Evaluate-STIG, SCC, Ansible Lockdown, and PowerShell DSC across Linux, Windows, Kubernetes, PostgreSQL, NGINX, and Cisco IOS-XE. Use when performing STIG/SCAP scans, triaging CKL/CKLB checklists, automating hardening playbooks, or preparing formal STIG deviation and POA&M packages."
-category: information-assurance
-risk: caution
-source: community
+category: security
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/disa-stig-scap-hardening
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [disa-stig, scap, xccdf, oval, openscap, hardening, rmf, compliance, ansible-lockdown, powershell-dsc]
 date_added: "2026-12-13"
 plugin: aas-information-assurance-high-assurance-systems

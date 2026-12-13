@@ -1,9 +1,14 @@
 ---
 name: network-telemetry-pcap-diagnostics
 description: "Designs, configures, and troubleshoots enterprise network observability (NetFlow v9, IPFIX, sFlow, SNMPv3, BMP, TWAMP/IP SLA) and performs wire-level packet capture analysis (SPAN/ERSPAN/EPC, tcpdump, tshark, TCP/MTU/ECN/TLS/DNS). Use when deploying flow/SNMP/BMP telemetry, capturing traffic, diagnosing retransmissions, zero-window stalls, PMTUD blackholes, microbursts, or executing structured network root-cause analysis."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/network-telemetry-pcap-diagnostics
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, telemetry, netflow, ipfix, sflow, snmpv3, bmp, pcap, tshark, diagnostics]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

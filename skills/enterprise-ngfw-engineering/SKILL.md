@@ -1,9 +1,14 @@
 ---
 name: enterprise-ngfw-engineering
 description: "Designs, configures, troubleshoots, and audits enterprise Next-Generation Firewalls across Palo Alto PAN-OS/Panorama, Fortinet FortiOS, and Cisco ASA/FTD, including NAT, SSL decryption, IKEv2/IPsec site-to-site VPNs, and rulebase hygiene. Use when authoring or reviewing firewall security policies, NAT/U-turn NAT, PBF, VDOMs, site-to-site IPsec tunnels, packet-path diagnostics, or rulebase cleanup audits."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/enterprise-ngfw-engineering
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, ngfw, firewall, palo-alto, fortinet, cisco-asa, cisco-ftd, ipsec, ikev2, nat, security-policy]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

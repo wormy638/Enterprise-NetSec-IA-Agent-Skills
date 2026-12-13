@@ -1,9 +1,14 @@
 ---
 name: data-classification-dlp-sanitization
 description: "Design enterprise data classification taxonomies, sensitivity labeling/IRM, multi-channel DLP policies, and NIST SP 800-88 Rev. 1 media sanitization workflows with certificate generation. Use when classifying regulated data (CUI, PII, PHI, PCI), configuring Microsoft Purview MIP/DLP or Symantec/Forcepoint DLP policies, planning phased DLP rollouts, or selecting Clear/Purge/Destroy sanitization methods and generating Certificates of Sanitization."
-category: information-assurance
-risk: caution
-source: community
+category: security
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/data-classification-dlp-sanitization
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [information-assurance, data-classification, dlp, microsoft-purview, irm, nist-800-88, media-sanitization, cui, pii, phi, pci-dss]
 date_added: "2026-12-13"
 plugin: aas-information-assurance-high-assurance-systems

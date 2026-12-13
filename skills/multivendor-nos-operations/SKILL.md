@@ -1,9 +1,14 @@
 ---
 name: multivendor-nos-operations
 description: "Operate, translate, and safely change multi-vendor network operating systems (Cisco IOS-XE, NX-OS, IOS-XR, Juniper Junos, Arista EOS, plus Nokia SR OS and FRR) using native commit/rollback idioms, show-output interpretation, and structured MOPs. Use when translating CLI across NOS platforms, building change MOPs with pre/post checks and atomic rollback plans, interpreting multi-vendor show outputs, or diffing pre/post operational state during maintenance windows."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/multivendor-nos-operations
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, multivendor, ios-xe, nx-os, ios-xr, junos, arista-eos, nokia-sros, frr, mop, rollback]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

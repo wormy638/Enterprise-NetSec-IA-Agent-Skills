@@ -1,9 +1,14 @@
 ---
 name: netbox-yang-gnmi-programmability
 description: "Models network state in NetBox or Nautobot as a Source of Truth, generates device configurations with Jinja2, manages devices via NETCONF, RESTCONF, YANG, and gNMI/gNOI, and builds OpenConfig streaming telemetry pipelines. Use when designing SoT schemas, writing pynetbox or GraphQL integrations, templating configs, automating NETCONF/RESTCONF/gNMI changes, or deploying gnmic and Telegraf telemetry collectors."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/netbox-yang-gnmi-programmability
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, netbox, nautobot, yang, netconf, restconf, gnmi, gnoi, openconfig, telemetry, jinja2, automation]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

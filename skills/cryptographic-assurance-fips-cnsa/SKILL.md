@@ -1,9 +1,14 @@
 ---
 name: cryptographic-assurance-fips-cnsa
 description: "Guides FIPS 140-3 CMVP validation boundaries, NSA CNSA 2.0 post-quantum transition planning, enterprise offline Root PKI key ceremonies, HSM/PKCS#11 operations, and PIV/CAC AAL3 authentication. Use when auditing cryptographic compliance, enabling OS FIPS mode, planning PQC migration, designing offline PKI ceremonies, operating CloudHSM/Luna/SoftHSM2, or configuring PIV/CAC mTLS."
-category: information-assurance
-risk: caution
-source: community
+category: security
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/cryptographic-assurance-fips-cnsa
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [cryptography, fips-140-3, cnsa-2-0, post-quantum, pki, hsm, pkcs11, piv-cac, nist-800-63, information-assurance]
 date_added: "2026-12-13"
 plugin: aas-information-assurance-high-assurance-systems

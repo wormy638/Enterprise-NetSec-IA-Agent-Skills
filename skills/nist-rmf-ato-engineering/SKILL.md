@@ -1,9 +1,14 @@
 ---
 name: nist-rmf-ato-engineering
 description: "Engineers end-to-end NIST SP 800-37 Rev 2 Risk Management Framework (RMF) and Authorization to Operate (ATO) packages, covering FIPS 199/CNSSI 1253 categorization, SSP/SAP/SAR/POA&M authoring, eMASS/Xacta packaging, ConMon, and ISA/MOU agreements. Use when categorizing federal or NSS systems, building or reviewing ATO/IATT/DATO packages, validating POA&M readiness, or preparing authorization artifacts."
-category: information-assurance
-risk: caution
-source: community
+category: security
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/nist-rmf-ato-engineering
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [nist-rmf, ato, fips-199, cnssi-1253, ssp, poam, emass, xacta, conmon, information-assurance]
 date_added: "2026-12-13"
 plugin: aas-information-assurance-high-assurance-systems

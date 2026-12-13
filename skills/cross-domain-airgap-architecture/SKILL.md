@@ -1,9 +1,14 @@
 ---
 name: cross-domain-airgap-architecture
 description: "Designs, hardens, and verifies NCDSMO Raise-the-Bar cross-domain solutions, optical unidirectional data diodes, CDR sanitization pipelines, and air-gapped software factories. Use when architecting Low-to-High or High-to-Low guards, IT/OT Purdue Level 3.5 diode gateways, deep content inspection pipelines, or offline OCI/APT/RPM/PyPI artifact mirroring with Sigstore/GPG/SLSA provenance verification."
-category: information-assurance
-risk: caution
-source: community
+category: security
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/cross-domain-airgap-architecture
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [cross-domain, air-gap, ncdsmo-rtb, data-diode, cdr, provenance, slsa, sigstore, high-assurance, purdue-model]
 date_added: "2026-12-13"
 plugin: aas-information-assurance-high-assurance-systems

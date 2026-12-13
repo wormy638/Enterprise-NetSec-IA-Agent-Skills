@@ -1,9 +1,14 @@
 ---
 name: enterprise-ddi-ipv6-rpki
 description: "Design and operate enterprise IPv6 addressing, DDI (DHCP/DNS/IPAM), L2/L3 First-Hop Security, and Internet routing security (RPKI/ROV, IRR, FlowSpec, RTBH). Use when planning IPv6 migrations or NAT64/464XLAT, configuring ISC Kea, BIND, Unbound, or Infoblox DDI, hardening access switches with DHCP snooping, DAI, RA Guard, or ND Inspection, or deploying RPKI RTR validation, bgpq4 IRR filters, MANRS controls, and BGP FlowSpec/RTBH."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/enterprise-ddi-ipv6-rpki
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, ipv6, ddi, dhcp, dns, dnssec, first-hop-security, rpki, rov, bgp, irr, flowspec]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

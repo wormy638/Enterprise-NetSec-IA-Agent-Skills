@@ -1,9 +1,14 @@
 ---
 name: datacenter-evpn-vxlan-fabric
 description: "Designs, configures, verifies, and troubleshoots production spine-leaf data center fabrics using BGP EVPN control plane and VXLAN data plane across Cisco NX-OS, Arista EOS, Juniper Junos (QFX), and SONiC/FRR. Use when planning Clos oversubscription and ASN/IP/VNI addressing, deploying L2VNI/L3VNI symmetric IRB and distributed anycast gateways, configuring MLAG/vPC or EVPN-MH ESI multihoming, interconnecting multi-pod/multi-site fabrics, tuning DC QoS/RoCEv2 or multicast/TRM, or debugging EVPN route types 1-5."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/datacenter-evpn-vxlan-fabric
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, datacenter, evpn, vxlan, bgp, spine-leaf, clos, mlag, vpc, qos, multicast]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

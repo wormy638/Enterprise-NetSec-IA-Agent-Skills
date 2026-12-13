@@ -1,9 +1,14 @@
 ---
 name: enterprise-wifi-rf-nac
 description: "Designs, configures, and troubleshoots enterprise Wi-Fi 6/6E/7 RF networks, wireless controllers/cloud platforms, 802.1X/MAB NAC, RADIUS/TACACS+, and MACsec 802.1AE. Use when planning 5/6 GHz channel and capacity designs, tuning roaming or WPA3-Enterprise, deploying Cisco Catalyst 9800/Meraki/Aruba/Mist WLANs, configuring FreeRADIUS/ISE/ClearPass/IBNS 2.0, or securing links with MACsec."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/enterprise-wifi-rf-nac
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, wifi, rf-design, 802-1x, nac, radius, tacacs, macsec, wpa3, wireless]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer

@@ -1,9 +1,14 @@
 ---
 name: cmmc-nist-800-171-cui
 description: "Guides Defense Industrial Base (DIB) CUI enclave scoping, NIST SP 800-171 Rev 2/Rev 3 and 800-172 control implementation, DoD SPRS score calculation, DFARS 252.204-7012/7019/7020/7021 compliance, and CMMC 2.0 Level 1-3 assessment readiness. Use when scoping a CUI enclave, calculating or auditing an SPRS score, building an SSP or POA&M, verifying FedRAMP Moderate equivalency, or preparing for a C3PAO or DIBCAC assessment."
-category: information-assurance
+category: security
 risk: safe
-source: community
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/cmmc-nist-800-171-cui
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [cmmc, nist-800-171, cui, dfars, sprs, dib, information-assurance, compliance, poam, enclave-scoping]
 date_added: "2026-12-13"
 plugin: aas-information-assurance-high-assurance-systems

@@ -1,9 +1,14 @@
 ---
 name: netdevops-automation-testing
 description: "Design, automate, and test multi-vendor network changes using Ansible, Python (Netmiko, Scrapli, NAPALM, Nornir), pyATS/Genie, ANTA, Batfish, and Containerlab in CI/CD pipelines. Use when building network playbooks, Python automation scripts, offline config verification, digital-twin labs, compliance checks, or gated network deployment pipelines."
-category: network-engineering
-risk: caution
-source: community
+category: devops
+risk: safe
+source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/tree/main/skills/netdevops-automation-testing
+source_repo: wormy638/Enterprise-NetSec-IA-Agent-Skills
+source_type: community
+author: wormy638
+license: MIT
+license_source: https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills/blob/main/LICENSE
 tags: [networking, netdevops, ansible, nornir, napalm, pyats, anta, batfish, containerlab, ci-cd]
 date_added: "2026-12-12"
 plugin: aas-enterprise-hybrid-network-engineer
