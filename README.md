@@ -1,7 +1,7 @@
 # 🛡️ Security & Network Engineering Skills
 
-> Production-grade agent skills built from the prioritized gap-analysis roadmap, authored to [AUTHORING_SPEC.md](AUTHORING_SPEC.md).  
-> **17 Skills** · **2 Specialized Plugins** · **45+ Reference Deep-Dives** · **20 Python 3.9+ Stdlib Helper Scripts**
+> Production-grade agentic skills engineered to close critical operational gaps in modern cyber defense, enterprise/hybrid network infrastructure, and high-assurance federal/defense Information Assurance—domains where existing AI coding-agent skill ecosystems overwhelmingly skew toward web application development and ad-hoc offensive checklists rather than deterministic infrastructure engineering, change safety, and regulatory assurance.  
+> **17 Skills** · **2 Specialized Plugins** · **45+ Reference Deep-Dives** · **20 Python 3.9+ Stdlib Helper Scripts** · Authored to [AUTHORING_SPEC.md](AUTHORING_SPEC.md)
 
 Every skill bundles:
 - 📄 **`SKILL.md`** — Operating rules, change-safety & atomic rollback primitives, multi-vendor configurations, verification matrices, and troubleshooting playbooks.
