@@ -10,6 +10,74 @@ Every skill bundles:
 
 ---
 
+## 🚀 How to Use
+
+### Option 1: Use Standalone (Any AI Coding Agent or CLI)
+
+Each skill directory under `skills/<skill-name>/` is completely self-contained (`SKILL.md` + `references/` + `scripts/`) and works independently with any agent that supports the `SKILL.md` standard (Google Antigravity, Claude Code, Codex, Cursor, Gemini CLI, etc.).
+
+1. **Clone this repository:**
+   ```bash
+   git clone https://github.com/wormy638/Defense-Assurance-Skills.git
+   cd Defense-Assurance-Skills
+   ```
+
+2. **Install one or all skills into your agent's skills directory:**
+   - **Google Antigravity (global):** copy `skills/<skill-name>` into `~/.gemini/config/skills/`
+   - **Claude Code (global / project):** copy `skills/<skill-name>` into `~/.claude/skills/` or `.claude/skills/`
+   - **Cursor / Codex / Gemini CLI:** copy `skills/<skill-name>` into your workspace's `.cursor/skills/` or `.agents/skills/` folder
+
+   ```bash
+   # Example: install a single skill globally for Antigravity
+   cp -r skills/routing-protocols-bgp-ospf-isis ~/.gemini/config/skills/
+
+   # Example: install all 17 skills globally
+   cp -r skills/* ~/.gemini/config/skills/
+   ```
+
+3. **Run any Python helper script directly (no `pip install` required):**
+   Every helper script uses Python 3.9+ standard library only and includes an offline `--demo` mode:
+   ```bash
+   python3 skills/routing-protocols-bgp-ospf-isis/scripts/rib_fib_diff.py --demo
+   python3 skills/disa-stig-scap-hardening/scripts/stig_analyzer.py --demo
+   python3 skills/cmmc-nist-800-171-cui/scripts/sprs_gap_analyzer.py --demo
+   ```
+
+---
+
+### Option 2: Use as a Plugin for `sickn33/agentic-awesome-skills`
+
+These skills and plugin manifests follow the structure and metadata conventions of [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills.git) (`skills/<skill-name>/SKILL.md` + `plugins/<plugin-id>/plugin.json`).
+
+1. **Clone both repositories side by side:**
+   ```bash
+   git clone https://github.com/sickn33/agentic-awesome-skills.git
+   git clone https://github.com/wormy638/Defense-Assurance-Skills.git
+   ```
+
+2. **Copy the skills and plugin manifests into `agentic-awesome-skills`:**
+   ```bash
+   # Copy all skills (or copy only Batch 1 / Batch 2 folders)
+   cp -r Defense-Assurance-Skills/skills/* agentic-awesome-skills/skills/
+
+   # Copy the specialized plugin manifests
+   mkdir -p agentic-awesome-skills/plugins
+   cp -r Defense-Assurance-Skills/plugins/* agentic-awesome-skills/plugins/
+   ```
+
+3. **Rebuild the catalog index (if using `agentic-awesome-skills` indexing scripts):**
+   ```bash
+   cd agentic-awesome-skills
+   # Re-index skills_index.json using the repo's index generator (if present)
+   npm run build-index 2>/dev/null || python3 scripts/generate_index.py 2>/dev/null || true
+   ```
+
+4. **Load by plugin or individual skill:**
+   - **Plugin 1 (`aas-enterprise-hybrid-network-engineer`):** loads all 10 Batch 1 Network Engineering skills as one bundle via [`plugins/aas-enterprise-hybrid-network-engineer/plugin.json`](plugins/aas-enterprise-hybrid-network-engineer/plugin.json).
+   - **Plugin 2 (`aas-information-assurance-high-assurance-systems`):** loads all 7 Batch 2 Information Assurance skills as one bundle via [`plugins/aas-information-assurance-high-assurance-systems/plugin.json`](plugins/aas-information-assurance-high-assurance-systems/plugin.json).
+
+---
+
 ## 🌐 Batch 1 — `AAS Enterprise & Hybrid Network Engineer` (10 Skills)
 
 📦 **Plugin Manifest:** [plugins/aas-enterprise-hybrid-network-engineer/plugin.json](plugins/aas-enterprise-hybrid-network-engineer/plugin.json)
