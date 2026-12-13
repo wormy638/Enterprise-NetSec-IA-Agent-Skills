@@ -1,4 +1,4 @@
-# 🛡️ Security & Network Engineering Skills
+# 🛡️ Enterprise NetSec & IA Agent Skills
 
 > Production-grade agentic skills engineered to close critical operational gaps in modern cyber defense, enterprise/hybrid network infrastructure, and high-assurance federal/defense Information Assurance—domains where existing AI coding-agent skill ecosystems overwhelmingly skew toward web application development and ad-hoc offensive checklists rather than deterministic infrastructure engineering, change safety, and regulatory assurance.  
 > **17 Skills** · **2 Specialized Plugins** · **45+ Reference Deep-Dives** · **20 Python 3.9+ Stdlib Helper Scripts** · Authored to [AUTHORING_SPEC.md](AUTHORING_SPEC.md)
@@ -18,8 +18,8 @@ Each skill directory under `skills/<skill-name>/` is completely self-contained (
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/wormy638/Defense-Assurance-Skills.git
-   cd Defense-Assurance-Skills
+   git clone https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills.git
+   cd Enterprise-NetSec-IA-Agent-Skills
    ```
 
 2. **Install one or all skills into your agent's skills directory:**
@@ -52,17 +52,17 @@ These skills and plugin manifests follow the structure and metadata conventions 
 1. **Clone both repositories side by side:**
    ```bash
    git clone https://github.com/sickn33/agentic-awesome-skills.git
-   git clone https://github.com/wormy638/Defense-Assurance-Skills.git
+   git clone https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills.git
    ```
 
 2. **Copy the skills and plugin manifests into `agentic-awesome-skills`:**
    ```bash
    # Copy all skills (or copy only Batch 1 / Batch 2 folders)
-   cp -r Defense-Assurance-Skills/skills/* agentic-awesome-skills/skills/
+   cp -r Enterprise-NetSec-IA-Agent-Skills/skills/* agentic-awesome-skills/skills/
 
    # Copy the specialized plugin manifests
    mkdir -p agentic-awesome-skills/plugins
-   cp -r Defense-Assurance-Skills/plugins/* agentic-awesome-skills/plugins/
+   cp -r Enterprise-NetSec-IA-Agent-Skills/plugins/* agentic-awesome-skills/plugins/
    ```
 
 3. **Rebuild the catalog index (if using `agentic-awesome-skills` indexing scripts):**
