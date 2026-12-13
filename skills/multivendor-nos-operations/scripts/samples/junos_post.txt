@@ -1,0 +1,30 @@
+# === show interfaces terse ===
+Interface               Admin Link Proto    Local                 Remote
+xe-0/0/0                up    up
+xe-0/0/0.0              up    up   inet     192.0.2.2/30
+xe-0/0/1                up    up
+xe-0/0/1.0              up    up   inet     198.51.100.1/30
+xe-0/0/2                up    up
+xe-0/0/2.0              up    up   inet     198.51.100.9/30
+lo0.0                   up    up   inet     203.0.113.2         --> 0/0
+
+# === show bgp summary ===
+Groups: 2 Peers: 2 Down peers: 0
+Table          Tot Paths  Act Paths Suppressed    History Damp State    Pending
+inet.0
+                     490        490          0          0          0          0
+Peer                     AS      InPkt     OutPkt    OutQ   Flaps Last Up/Dwn State|#Active/Received/Accepted/Damped...
+198.51.100.2          64501       8490       8470       0       0    5d 2:24:11 Establ
+  inet.0: 350/350/350/0
+198.51.100.10         64503         42         40       0       0       00:04:18 Establ
+  inet.0: 140/140/140/0
+
+# === show route summary ===
+Autonomous system number: 64500
+Router ID: 203.0.113.2
+
+inet.0: 504 destinations, 504 routes (504 active, 0 holddown, 0 hidden)
+              Direct:      4 routes,      4 active
+               Local:      4 routes,      4 active
+              Static:      6 routes,      6 active
+                 BGP:    490 routes,    490 active

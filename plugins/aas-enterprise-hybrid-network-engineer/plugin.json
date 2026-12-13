@@ -1,0 +1,94 @@
+{
+  "id": "aas-enterprise-hybrid-network-engineer",
+  "name": "AAS Enterprise & Hybrid Network Engineer",
+  "version": "1.0.0",
+  "description": "Enterprise, data center, campus, WAN, security-appliance, and NetDevOps engineering skills covering physical, hybrid, and programmable network infrastructure.",
+  "category": "network-engineering",
+  "date_added": "2026-12-12",
+  "source_roadmap": "gap_analysis_report.md (Section 7.A, Proposed Plugin 1)",
+  "skills": [
+    {
+      "name": "routing-protocols-bgp-ospf-isis",
+      "path": "skills/routing-protocols-bgp-ospf-isis/SKILL.md",
+      "summary": "Production eBGP/iBGP, OSPFv2/v3, IS-IS, BFD, route-policy/community design, and RIB-vs-FIB troubleshooting.",
+      "scripts": [
+        "skills/routing-protocols-bgp-ospf-isis/scripts/rib_fib_diff.py",
+        "skills/routing-protocols-bgp-ospf-isis/scripts/bgp_bestpath_explainer.py"
+      ]
+    },
+    {
+      "name": "datacenter-evpn-vxlan-fabric",
+      "path": "skills/datacenter-evpn-vxlan-fabric/SKILL.md",
+      "summary": "Spine-leaf Clos design, BGP EVPN control plane, VXLAN IRB, MLAG/vPC/ESI, QoS, and multicast.",
+      "scripts": [
+        "skills/datacenter-evpn-vxlan-fabric/scripts/fabric_plan_generator.py"
+      ]
+    },
+    {
+      "name": "multivendor-nos-operations",
+      "path": "skills/multivendor-nos-operations/SKILL.md",
+      "summary": "Cisco IOS-XE/NX-OS/IOS-XR, Juniper Junos, and Arista EOS CLI operations, show-output interpretation, pre/post checks, and atomic rollback plans.",
+      "scripts": [
+        "skills/multivendor-nos-operations/scripts/nos_snapshot_diff.py"
+      ]
+    },
+    {
+      "name": "enterprise-ngfw-engineering",
+      "path": "skills/enterprise-ngfw-engineering/SKILL.md",
+      "summary": "Palo Alto PAN-OS, Fortinet FortiOS, and Cisco ASA/FTD zone policy, App-ID, NAT, IKEv2/IPsec diagnostics, and rulebase hygiene audits.",
+      "scripts": [
+        "skills/enterprise-ngfw-engineering/scripts/ngfw_rule_hygiene.py"
+      ]
+    },
+    {
+      "name": "netdevops-automation-testing",
+      "path": "skills/netdevops-automation-testing/SKILL.md",
+      "summary": "Ansible Network, Nornir/Netmiko/Scrapli/NAPALM, pyATS/ANTA state validation, Batfish offline verification, and Containerlab topologies.",
+      "scripts": [
+        "skills/netdevops-automation-testing/scripts/config_compliance.py"
+      ]
+    },
+    {
+      "name": "netbox-yang-gnmi-programmability",
+      "path": "skills/netbox-yang-gnmi-programmability/SKILL.md",
+      "summary": "NetBox/Nautobot Source-of-Truth modeling, Jinja2 config generation, NETCONF/RESTCONF/YANG, and gNMI/OpenConfig streaming telemetry.",
+      "scripts": [
+        "skills/netbox-yang-gnmi-programmability/scripts/netbox_inventory_exporter.py"
+      ]
+    },
+    {
+      "name": "enterprise-ddi-ipv6-rpki",
+      "path": "skills/enterprise-ddi-ipv6-rpki/SKILL.md",
+      "summary": "Dual-stack and IPv6-only design, ISC Kea/Infoblox DHCP & split-horizon DNS, First-Hop Security, and RPKI/IRR/MANRS/FlowSpec routing security.",
+      "scripts": [
+        "skills/enterprise-ddi-ipv6-rpki/scripts/ipv6_plan_generator.py",
+        "skills/enterprise-ddi-ipv6-rpki/scripts/rpki_rov_validator.py"
+      ]
+    },
+    {
+      "name": "enterprise-wifi-rf-nac",
+      "path": "skills/enterprise-wifi-rf-nac/SKILL.md",
+      "summary": "Wi-Fi 6/6E/7 (802.11ax/be) RF planning, roaming diagnostics, WPA3-Enterprise, 802.1X EAP-TLS, RADIUS/TACACS+, Cisco ISE/ClearPass NAC, and MACsec.",
+      "scripts": [
+        "skills/enterprise-wifi-rf-nac/scripts/wifi_rf_planner.py",
+        "skills/enterprise-wifi-rf-nac/scripts/channel_reuse_planner.py"
+      ]
+    },
+    {
+      "name": "sdwan-sase-architecture",
+      "path": "skills/sdwan-sase-architecture/SKILL.md",
+      "summary": "Enterprise SD-WAN overlay/underlay SLA engineering (Cisco Catalyst SD-WAN, Fortinet, Prisma, EdgeConnect) and SSE/SASE integration.",
+      "scripts": [
+        "skills/sdwan-sase-architecture/scripts/sdwan_sla_simulator.py"
+      ]
+    },
+    {
+      "name": "network-telemetry-pcap-diagnostics",
+      "path": "skills/network-telemetry-pcap-diagnostics/SKILL.md",
+      "summary": "NetFlow/IPFIX/sFlow, SNMPv3, BMP, active monitoring, and advanced tshark/TCP/MTU wire-level root-cause analysis.",
+      "scripts": [
+        "skills/network-telemetry-pcap-diagnostics/scripts/pcap_tcp_analyzer.py"
+      ]
+    }
+  ]
+}

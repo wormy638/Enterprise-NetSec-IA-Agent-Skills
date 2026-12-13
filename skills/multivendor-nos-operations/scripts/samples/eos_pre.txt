@@ -1,0 +1,28 @@
+! === show ip interface brief ===
+                                                                              Address
+Interface         IP Address           Status       Protocol            MTU    Owner
+----------------- -------------------- ------------ -------------- --------- -------
+Ethernet1         198.51.100.1/30      up           up                 1500
+Ethernet2         198.51.100.5/30      up           up                 1500
+Loopback0         203.0.113.3/32       up           up                65535
+
+! === show ip bgp summary ===
+BGP summary information for VRF default
+Router identifier 203.0.113.3, local AS number 64500
+Neighbor Status Codes: m - Under maintenance
+  Neighbor         V AS           MsgRcvd   MsgSent  InQ OutQ  Up/Down State   PfxRcd PfxAcc
+  198.51.100.2     4 64501           1240      1235    0    0    1d02h Estab   280    280
+  198.51.100.6     4 64502            980       975    0    0    1d02h Estab   150    150
+
+! === show ip route summary ===
+Operating routing protocol model: multi-agent
+Configured routing protocol model: multi-agent
+
+VRF: default
+Route Source                                Number Of Routes
+------------------------------------------- ----------------
+connected                                                  3
+static                                                     4
+bgp                                                      430
+  External: 430 Internal: 0
+Total Routes                                             437

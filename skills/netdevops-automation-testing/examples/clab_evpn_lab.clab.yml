@@ -1,0 +1,55 @@
+# Containerlab multi-vendor digital-twin topology (cEOS + SR Linux + FRR).
+# Prerequisites:
+#   - Import Arista cEOS image locally: docker import cEOS-lab-4.32.0F.tar ceos:4.32.0F
+#   - Pull Nokia SR Linux & FRR images:
+#       docker pull ghcr.io/nokia/srlinux:24.3.1
+#       docker pull quay.io/frrouting/frr:10.0.1
+#
+# Lifecycle:
+#   sudo containerlab deploy -t examples/clab_evpn_lab.clab.yml
+#   sudo containerlab inspect -t examples/clab_evpn_lab.clab.yml
+#   sudo containerlab destroy -t examples/clab_evpn_lab.clab.yml --cleanup
+
+name: hybrid-dc-lab
+
+mgmt:
+  network: clab-hybrid-mgmt
+  ipv4-subnet: 192.0.2.0/24
+
+topology:
+  nodes:
+    spine1:
+      kind: ceos
+      image: ceos:4.32.0F
+      mgmt-ipv4: 192.0.2.10
+      startup-config: configs/spine1.cfg
+
+    leaf1:
+      kind: ceos
+      image: ceos:4.32.0F
+      mgmt-ipv4: 192.0.2.11
+      startup-config: configs/leaf1.cfg
+
+    leaf2:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:24.3.1
+      type: ixrd2l
+      mgmt-ipv4: 192.0.2.12
+      startup-config: configs/leaf2.srl.cfg
+
+    wan-edge1:
+      kind: linux
+      image: quay.io/frrouting/frr:10.0.1
+      mgmt-ipv4: 192.0.2.20
+      binds:
+        - configs/wan-edge1/daemons:/etc/frr/daemons
+        - configs/wan-edge1/frr.conf:/etc/frr/frr.conf
+
+  links:
+    # Spine-to-Leaf fabric links
+    - endpoints: ["spine1:eth1", "leaf1:eth1"]
+    - endpoints: ["spine1:eth2", "leaf2:e1-1"]
+    # Spine-to-WAN-Edge uplink
+    - endpoints: ["spine1:eth3", "wan-edge1:eth1"]
+    # Direct leaf-to-leaf test link
+    - endpoints: ["leaf1:eth2", "leaf2:e1-2"]

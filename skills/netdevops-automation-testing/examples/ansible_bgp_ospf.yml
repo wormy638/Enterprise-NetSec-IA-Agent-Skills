@@ -1,0 +1,133 @@
+---
+# Multi-vendor network automation playbook using Ansible resource modules.
+# Run in dry-run with diff first:
+#   ansible-playbook -i inventory.yml examples/ansible_bgp_ospf.yml --check --diff
+#
+# Connection plugins (set per group/host in inventory):
+#   Cisco IOS-XE / NX-OS : ansible_connection: ansible.netcommon.network_cli
+#   Arista EOS           : ansible_connection: ansible.netcommon.httpapi (eAPI) or network_cli
+#   Juniper Junos        : ansible_connection: ansible.netcommon.netconf
+
+- name: Configure Cisco IOS-XE L3 interfaces and BGP global (network_cli)
+  hosts: ios_routers
+  gather_facts: false
+  vars:
+    ansible_connection: ansible.netcommon.network_cli
+    ansible_network_os: cisco.ios.ios
+  tasks:
+    - name: Backup running configuration before change
+      cisco.ios.ios_config:
+        backup: true
+        backup_options:
+          dir_path: ./backups
+          filename: "{{ inventory_hostname }}-pre.cfg"
+      when: not ansible_check_mode
+
+    - name: Ensure loopback and uplink L3 addressing (idempotent resource module)
+      cisco.ios.ios_l3_interfaces:
+        config:
+          - name: Loopback0
+            ipv4:
+              - address: 192.0.2.1/32
+          - name: GigabitEthernet0/0/0
+            ipv4:
+              - address: 198.51.100.1/30
+        state: merged
+
+    - name: Ensure BGP global settings and neighbor
+      cisco.ios.ios_bgp_global:
+        config:
+          as_number: "65100"
+          bgp:
+            router_id:
+              address: 192.0.2.1
+            log_neighbor_changes: true
+          neighbors:
+            - neighbor_address: 198.51.100.2
+              remote_as: "65101"
+              description: "EBGP-TO-LEAF1"
+        state: merged
+
+- name: Configure Arista EOS BGP and interfaces via eAPI (httpapi)
+  hosts: eos_switches
+  gather_facts: false
+  vars:
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: arista.eos.eos
+    ansible_httpapi_use_ssl: true
+    ansible_httpapi_validate_certs: true
+  tasks:
+    - name: Ensure Loopback0 and Ethernet1 L3 interfaces
+      arista.eos.eos_l3_interfaces:
+        config:
+          - name: Loopback0
+            ipv4:
+              - address: 192.0.2.11/32
+          - name: Ethernet1
+            ipv4:
+              - address: 198.51.100.2/30
+        state: merged
+
+    - name: Ensure BGP global process on EOS
+      arista.eos.eos_bgp_global:
+        config:
+          as_number: "65101"
+          router_id: 192.0.2.11
+          neighbor:
+            - peer: 198.51.100.1
+              remote_as: "65100"
+              description: "EBGP-TO-CORE1"
+        state: merged
+
+- name: Configure Cisco NX-OS VLANs and OSPF (network_cli)
+  hosts: nxos_switches
+  gather_facts: false
+  vars:
+    ansible_connection: ansible.netcommon.network_cli
+    ansible_network_os: cisco.nxos.nxos
+  tasks:
+    - name: Ensure production VLANs exist
+      cisco.nxos.nxos_vlans:
+        config:
+          - vlan_id: 100
+            name: APP_TIER
+            state: active
+          - vlan_id: 200
+            name: DB_TIER
+            state: active
+        state: merged
+
+    - name: Ensure OSPF process 100 router-id
+      cisco.nxos.nxos_ospfv2:
+        config:
+          processes:
+            - process_id: "100"
+              router_id: 192.0.2.21
+        state: merged
+
+- name: Configure Juniper Junos interfaces via NETCONF with confirmed commit
+  hosts: junos_routers
+  gather_facts: false
+  vars:
+    ansible_connection: ansible.netcommon.netconf
+    ansible_network_os: junipernetworks.junos.junos
+  tasks:
+    - name: Apply Junos interface config using commit confirmed (auto-rollback in 5 min)
+      junipernetworks.junos.junos_config:
+        lines:
+          - set interfaces lo0 unit 0 family inet address 192.0.2.31/32
+          - set routing-options autonomous-system 65200
+          - set routing-options router-id 192.0.2.31
+        confirm: 5
+        confirm_commit: false
+        comment: "NetDevOps change: loopback and BGP ASN baseline"
+
+    - name: Verify NETCONF reachability before confirming commit
+      junipernetworks.junos.junos_command:
+        commands:
+          - show interfaces lo0 terse
+
+    - name: Confirm the pending Junos commit once checks succeed
+      junipernetworks.junos.junos_config:
+        confirm_commit: true
+      when: not ansible_check_mode

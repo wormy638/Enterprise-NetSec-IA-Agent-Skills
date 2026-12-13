@@ -1,0 +1,23 @@
+! === show ip interface brief ===
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0/0   192.0.2.1       YES NVRAM  up                    up
+GigabitEthernet0/0/1   198.51.100.1    YES manual up                    up
+GigabitEthernet0/0/2   198.51.100.5    YES manual up                    up
+Loopback0              203.0.113.1     YES NVRAM  up                    up
+
+! === show bgp ipv4 unicast summary ===
+BGP router identifier 203.0.113.1, local AS number 64500
+BGP table version is 1420, main routing table version 1420
+
+Neighbor        V           AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+198.51.100.2    4        64501    4820    4812     1420    0    0 3d14h             410
+198.51.100.6    4        64502    3190    3185     1420    0    0 2d06h             220
+
+! === show ip route summary ===
+IP routing table name is default (0x0)
+IP routing table maximum-paths is 32
+Route Source    Networks    Subnets     Replicates  Overhead    Memory (bytes)
+connected       0           4           0           384         1152
+static          1           2           0           288         864
+bgp 64500       120         510         0           60480       181440
+Total           121         516         0           61152       183456

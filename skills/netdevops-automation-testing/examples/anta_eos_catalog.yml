@@ -1,0 +1,57 @@
+# Arista Network Test Automation (ANTA) test catalog for EOS fabric validation.
+# Execute against an ANTA inventory (eAPI over HTTPS):
+#   anta nrfu -u admin -p "$EOS_PASSWORD" -i inventory.yml -c examples/anta_eos_catalog.yml table
+#   anta nrfu -u admin -p "$EOS_PASSWORD" -i inventory.yml -c examples/anta_eos_catalog.yml json --output report.json
+
+anta.tests.system:
+  - VerifyUptime:
+      minimum: 300
+  - VerifyReloadCause: {}
+  - VerifyNTP: {}
+  - VerifyCoredump: {}
+  - VerifyMemoryUtilization: {}
+  - VerifyCPUUtilization: {}
+
+anta.tests.configuration:
+  - VerifyZeroTouch: {}
+  - VerifyRunningConfigDiffs: {}
+
+anta.tests.interfaces:
+  - VerifyInterfaceUtilization: {}
+  - VerifyInterfaceErrors: {}
+  - VerifyInterfacesStatus:
+      interfaces:
+        - name: Loopback0
+          status: up
+        - name: Ethernet1
+          status: up
+        - name: Ethernet2
+          status: up
+
+anta.tests.routing.generic:
+  - VerifyRoutingProtocolModel:
+      model: multi-agent
+  - VerifyRoutingTableEntry:
+      vrf: default
+      routes:
+        - 192.0.2.1/32
+        - 192.0.2.10/32
+
+anta.tests.routing.bgp:
+  - VerifyBGPPeerCount:
+      address_families:
+        - afi: ipv4
+          safi: unicast
+          vrf: default
+          num_peers: 2
+  - VerifyBGPSpecificPeers:
+      address_families:
+        - afi: ipv4
+          safi: unicast
+          vrf: default
+          peers:
+            - peer_address: 198.51.100.1
+              capabilities:
+                - multiprotocol
+                - routeRefresh
+            - peer_address: 198.51.100.5

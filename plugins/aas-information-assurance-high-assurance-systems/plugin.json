@@ -1,0 +1,67 @@
+{
+  "id": "aas-information-assurance-high-assurance-systems",
+  "name": "AAS Information Assurance & High-Assurance Systems",
+  "version": "1.0.0",
+  "description": "Federal, defense, and high-assurance Information Assurance engineering skills covering NIST RMF/ATO, DISA STIG/SCAP, CMMC 2.0/800-171, FIPS 140-3/CNSA 2.0, Cross-Domain/Air-Gap, DLP/800-88 sanitization, and MAC/TPM/Confidential Computing.",
+  "category": "information-assurance",
+  "date_added": "2026-12-13",
+  "source_roadmap": "gap_analysis_report.md (Section 7.B, Proposed Plugin 2)",
+  "skills": [
+    {
+      "name": "nist-rmf-ato-engineering",
+      "path": "skills/nist-rmf-ato-engineering/SKILL.md",
+      "summary": "End-to-end NIST SP 800-37 Rev 2 lifecycle, FIPS 199 / CNSSI 1253 categorization, SSP/SAP/SAR/POA&M authoring, and eMASS/ATO readiness.",
+      "scripts": [
+        "skills/nist-rmf-ato-engineering/scripts/rmf_readiness_validator.py"
+      ]
+    },
+    {
+      "name": "disa-stig-scap-hardening",
+      "path": "skills/disa-stig-scap-hardening/SKILL.md",
+      "summary": "DISA STIG/SRG assessment and automated Ansible/DSC remediation across RHEL, Ubuntu, Windows Server, K8s, databases, and network devices, with CKL/XCCDF handling.",
+      "scripts": [
+        "skills/disa-stig-scap-hardening/scripts/stig_analyzer.py"
+      ]
+    },
+    {
+      "name": "cmmc-nist-800-171-cui",
+      "path": "skills/cmmc-nist-800-171-cui/SKILL.md",
+      "summary": "CMMC 2.0 Level 1-3, NIST SP 800-171 Rev 2/3 & 800-172, DFARS 252.204-7012, SPRS scoring, and CUI enclave boundary design.",
+      "scripts": [
+        "skills/cmmc-nist-800-171-cui/scripts/sprs_gap_analyzer.py"
+      ]
+    },
+    {
+      "name": "cryptographic-assurance-fips-cnsa",
+      "path": "skills/cryptographic-assurance-fips-cnsa/SKILL.md",
+      "summary": "FIPS 140-3 CMVP validation boundaries, NSA CNSA 2.0 post-quantum transition, HSM/PKCS#11 ceremonies, and PIV/CAC AAL3 authentication.",
+      "scripts": [
+        "skills/cryptographic-assurance-fips-cnsa/scripts/crypto_readiness_auditor.py"
+      ]
+    },
+    {
+      "name": "cross-domain-airgap-architecture",
+      "path": "skills/cross-domain-airgap-architecture/SKILL.md",
+      "summary": "NCDSMO Raise-the-Bar cross-domain guards, unidirectional data diodes, CDR pipelines, and air-gapped artifact mirroring and provenance verification.",
+      "scripts": [
+        "skills/cross-domain-airgap-architecture/scripts/airgap_manifest_verifier.py"
+      ]
+    },
+    {
+      "name": "data-classification-dlp-sanitization",
+      "path": "skills/data-classification-dlp-sanitization/SKILL.md",
+      "summary": "Sensitivity taxonomy, Microsoft Purview/enterprise DLP policy engineering, and NIST SP 800-88 Rev 1 media sanitization verification.",
+      "scripts": [
+        "skills/data-classification-dlp-sanitization/scripts/sanitization_advisor.py"
+      ]
+    },
+    {
+      "name": "system-integrity-mac-attestation",
+      "path": "skills/system-integrity-mac-attestation/SKILL.md",
+      "summary": "Custom SELinux/AppArmor policy engineering, FIM (AIDE/IMA), UEFI Secure Boot, TPM 2.0 remote attestation, and Confidential Computing (SEV-SNP/TDX/Nitro).",
+      "scripts": [
+        "skills/system-integrity-mac-attestation/scripts/mac_integrity_triage.py"
+      ]
+    }
+  ]
+}
